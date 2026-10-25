@@ -23,11 +23,12 @@
 ## 截图
 
 <p>
-  <img src="assets/phone-home.jpg" width="220" alt="手机首页">
-  <img src="assets/phone-storybook.jpg" width="220" alt="森林绘本">
+  <img src="assets/phone-home.jpg" width="220" alt="首页">
+  <img src="assets/phone-talk.jpg" width="220" alt="夜谈">
+  <img src="assets/phone-flow.jpg" width="220" alt="心流">
 </p>
 
-<img src="assets/mac-home.jpg" width="640" alt="Mac 首页">
+<img src="assets/story-page.jpg" width="330" alt="每日绘本《等影子》">
 
 完整展示页：https://siyuanseever.github.io/sensen-story/
 
