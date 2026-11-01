@@ -55,6 +55,8 @@
     .cards img { width: 100%; border-radius: 18px; box-shadow: 0 14px 40px rgba(80, 55, 25, .18); }
     .phones img { width: 100%; max-width: 280px; border-radius: 28px; box-shadow: 0 14px 40px rgba(80, 55, 25, .2); }
     figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); }
+    .try { text-align: center; }
+    .try img { width: 200px; height: 200px; border-radius: 18px; box-shadow: 0 14px 40px rgba(80, 55, 25, .18); }
     .mac img { width: 100%; border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .25); }
     .mac figcaption { margin-top: 12px; }
     .tech { display: grid; gap: 8px 24px; grid-template-columns: max-content 1fr; font-size: 15.5px; }
@@ -106,12 +108,18 @@
       </figure>
     </section>
 
+    <section class="try">
+      <h2>扫码体验</h2>
+      <p class="sub">手机扫一下，或者在微信里长按识别。第一次打开会慢一点，等几秒就好。</p>
+      <img src="assets/try-qr.png" alt="森森物语体验二维码" width="560" height="560">
+    </section>
+
     <section>
       <h2>怎么做的</h2>
       <p class="sub">产品设计、插画风格、前后端与对话逻辑，都是一个人完成。</p>
       <dl class="tech">
         <dt>Mac App</dt><dd>Swift / SwiftUI，直接读写本地 SQLite</dd>
-        <dt>手机端</dt><dd>网页 App，私有访问，不暴露公网</dd>
+        <dt>手机端</dt><dd>网页 App，凭邀请进入，每人一份自己的数据</dd>
         <dt>对话</dt><dd>记忆提取、总结、危机安全和对话共用一套逻辑</dd>
         <dt>每日内容</dt><dd>每天早上定时生成首页、推荐和绘本</dd>
       </dl>

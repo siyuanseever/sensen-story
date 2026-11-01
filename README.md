@@ -35,12 +35,20 @@
 
 ***
 
+## 扫码体验
+
+<img src="assets/try-qr.png" width="200" alt="森森物语体验二维码">
+
+手机扫一下，或者在微信里长按识别。第一次打开会慢一点，等几秒就好。
+
+***
+
 ## 技术概览
 
 | 部分 | 做法 |
 |---|---|
 | Mac app | Swift / SwiftUI，直接打开本地 SQLite（WAL） |
-| 手机端 | Python 服务 + 网页，经 Tailscale 私有访问，不暴露公网 |
+| 手机端 | Python 服务 + 网页，凭邀请进入，每人一份自己的数据 |
 | 每日任务 | Python，launchd 每天 7:30 生成今日首页 |
 | 对话 | DeepSeek；记忆提取、总结、危机安全逻辑和对话共用一套 |
 | 语音 | edge-tts |
