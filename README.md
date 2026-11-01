@@ -23,8 +23,10 @@
 ## 截图
 
 <p>
-  <img src="assets/phone-home.jpg" width="220" alt="手机首页">
-  <img src="assets/phone-storybook.jpg" width="220" alt="森林绘本">
+  <img src="assets/card-night-talk.jpg" width="230" alt="夜谈">
+  <img src="assets/card-daily.jpg" width="230" alt="每天">
+  <img src="assets/card-lazy.jpg" width="230" alt="摆烂">
+  <img src="assets/card-mood.jpg" width="230" alt="心情">
 </p>
 
 <img src="assets/mac-home.jpg" width="640" alt="Mac 首页">
