@@ -56,7 +56,7 @@
     .phones img { width: 100%; max-width: 280px; border-radius: 28px; box-shadow: 0 14px 40px rgba(80, 55, 25, .2); }
     figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); }
     .try { text-align: center; }
-    .try img { width: 200px; height: 200px; border-radius: 18px; box-shadow: 0 14px 40px rgba(80, 55, 25, .18); }
+    .try img { display: block; width: 100%; max-width: 460px; height: auto; margin-inline: auto; border-radius: 18px; box-shadow: 0 14px 40px rgba(80, 55, 25, .18); }
     .mac img { width: 100%; border-radius: 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .25); }
     .mac figcaption { margin-top: 12px; }
     .tech { display: grid; gap: 8px 24px; grid-template-columns: max-content 1fr; font-size: 15.5px; }
@@ -111,7 +111,9 @@
     <section class="try">
       <h2>扫码体验</h2>
       <p class="sub">手机扫一下，或者在微信里长按识别。第一次打开会慢一点，等几秒就好。</p>
-      <img src="assets/try-qr.png" alt="森森物语体验二维码" width="560" height="560">
+      <a href="assets/try-qr.png" aria-label="查看森森物语分享图原图">
+        <img src="assets/try-qr.png" alt="森森物语淡紫色分享图，内含体验二维码" width="1080" height="1080">
+      </a>
     </section>
 
     <section>
